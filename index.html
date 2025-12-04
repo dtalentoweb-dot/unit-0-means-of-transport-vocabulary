@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vocabulario Medios de Transporte</title>
+<style>
+    /* ESTILOS BASE Y FUENTE */
+    body { 
+        font-family: 'Inter', Arial, sans-serif; 
+        padding: 20px; 
+        background-color: #f4f4f4; 
+    }
+    
+    /* ESTILOS DE LA TABLA */
+    .vocab-table {
+        width: 100%;
+        max-width: 900px; 
+        margin: 20px auto; 
+        border-collapse: collapse;
+        background-color: white;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        border-radius: 8px;
+        overflow: hidden; 
+    }
+    
+    .vocab-table th, .vocab-table td {
+        padding: 15px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+        vertical-align: middle;
+    }
+    
+    .vocab-table th {
+        background-color: #2c3e50;
+        color: white;
+        text-transform: uppercase;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+    
+    .vocab-table tr:nth-child(even) { background-color: #f9f9f9; }
+    .vocab-table tr:hover { background-color: #f1f1f1; }
+
+    /* Columnas específicas */
+    .col-audio { text-align: center; width: 80px; }
+    .col-spanish { color: #555; }
+    
+    /* ESTILO DEL BOTÓN PLAY */
+    .play-btn {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.1s, background-color 0.2s;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+    
+    .play-btn:hover { background-color: #2980b9; transform: scale(1.1); }
+    .play-btn:active { transform: scale(0.95); }
+    
+    .play-btn svg { width: 16px; height: 16px; fill: white; margin-left: 2px; }
+    
+</style>
+</head>
+<body>
+
+<table class="vocab-table">
+    <thead>
+        <tr>
+            <th>ENGLISH</th>
+            <th class="col-audio">AUDIO</th>
+            <th>ESPA&Ntilde;OL</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>Ambulance</td><td class="col-audio"><audio id="aud-ambulance" src="ambulance.mp3"></audio><button class="play-btn" onclick="playAudio('aud-ambulance')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Ambulancia</td></tr>
+        <tr><td>Bicycle / Bike</td><td class="col-audio"><audio id="aud-bicycle" src="bicycle.mp3"></audio><button class="play-btn" onclick="playAudio('aud-bicycle')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Bicicleta</td></tr>
+        <tr><td>Boat</td><td class="col-audio"><audio id="aud-boat" src="boat.mp3"></audio><button class="play-btn" onclick="playAudio('aud-boat')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Barco</td></tr>
+        <tr><td>Bus</td><td class="col-audio"><audio id="aud-bus" src="bus.mp3"></audio><button class="play-btn" onclick="playAudio('aud-bus')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Autob&uacute;s</td></tr>
+        <tr><td>Cable car</td><td class="col-audio"><audio id="aud-cable_car" src="cable_car.mp3"></audio><button class="play-btn" onclick="playAudio('aud-cable_car')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Telef&eacute;rico</td></tr>
+        <tr><td>Caravan / Motorhome</td><td class="col-audio"><audio id="aud-caravan" src="caravan.mp3"></audio><button class="play-btn" onclick="playAudio('aud-caravan')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Caravana / Autocaravana</td></tr>
+        <tr><td>Car</td><td class="col-audio"><audio id="aud-car" src="car.mp3"></audio><button class="play-btn" onclick="playAudio('aud-car')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Coche</td></tr>
+        <tr><td>Cruise ship</td><td class="col-audio"><audio id="aud-cruise_ship" src="cruise_ship.mp3"></audio><button class="play-btn" onclick="playAudio('aud-cruise_ship')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Crucero</td></tr>
+        <tr><td>Electric scooter</td><td class="col-audio"><audio id="aud-electric_scooter" src="electric_scooter.mp3"></audio><button class="play-btn" onclick="playAudio('aud-electric_scooter')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Patinete el&eacute;ctrico</td></tr>
+        <tr><td>Ferry</td><td class="col-audio"><audio id="aud-ferry" src="ferry.mp3"></audio><button class="play-btn" onclick="playAudio('aud-ferry')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Ferry</td></tr>
+        <tr><td>Fire truck</td><td class="col-audio"><audio id="aud-fire_truck" src="fire_truck.mp3"></audio><button class="play-btn" onclick="playAudio('aud-fire_truck')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Cami&oacute;n de bomberos</td></tr>
+        <tr><td>Helicopter</td><td class="col-audio"><audio id="aud-helicopter" src="helicopter.mp3"></audio><button class="play-btn" onclick="playAudio('aud-helicopter')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Helic&oacute;ptero</td></tr>
+        <tr><td>Hot-air balloon</td><td class="col-audio"><audio id="aud-hot_air_balloon" src="hot_air_balloon.mp3"></audio><button class="play-btn" onclick="playAudio('aud-hot_air_balloon')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Globo aerost&aacute;tico</td></tr>
+        <tr><td>Jet ski</td><td class="col-audio"><audio id="aud-jet_ski" src="jet_ski.mp3"></audio><button class="play-btn" onclick="playAudio('aud-jet_ski')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Moto acu&aacute;tica</td></tr>
+        <tr><td>Lorry / Truck</td><td class="col-audio"><audio id="aud-lorry" src="lorry.mp3"></audio><button class="play-btn" onclick="playAudio('aud-lorry')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Cami&oacute;n</td></tr>
+        <tr><td>Metro / Underground / Subway</td><td class="col-audio"><audio id="aud-metro" src="metro.mp3"></audio><button class="play-btn" onclick="playAudio('aud-metro')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Metro / Subterr&aacute;neo</td></tr>
+        <tr><td>Minibus</td><td class="col-audio"><audio id="aud-minibus" src="minibus.mp3"></audio><button class="play-btn" onclick="playAudio('aud-minibus')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Microb&uacute;s</td></tr>
+        <tr><td>Motorbike / Motorcycle</td><td class="col-audio"><audio id="aud-motorbike" src="motorbike.mp3"></audio><button class="play-btn" onclick="playAudio('aud-motorbike')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Motocicleta</td></tr>
+        <tr><td>Plane / Airplane</td><td class="col-audio"><audio id="aud-plane" src="plane.mp3"></audio><button class="play-btn" onclick="playAudio('aud-plane')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Avi&oacute;n</td></tr>
+        <tr><td>Police car</td><td class="col-audio"><audio id="aud-police_car" src="police_car.mp3"></audio><button class="play-btn" onclick="playAudio('aud-police_car')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Coche de polic&iacute;a</td></tr>
+        <tr><td>Rocket</td><td class="col-audio"><audio id="aud-rocket" src="rocket.mp3"></audio><button class="play-btn" onclick="playAudio('aud-rocket')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Cohete</td></tr>
+        <tr><td>Scooter</td><td class="col-audio"><audio id="aud-scooter" src="scooter.mp3"></audio><button class="play-btn" onclick="playAudio('aud-scooter')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Scooter / Patinete</td></tr>
+        <tr><td>Ship</td><td class="col-audio"><audio id="aud-ship" src="ship.mp3"></audio><button class="play-btn" onclick="playAudio('aud-ship')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Barco grande</td></tr>
+        <tr><td>Skateboard</td><td class="col-audio"><audio id="aud-skateboard" src="skateboard.mp3"></audio><button class="play-btn" onclick="playAudio('aud-skateboard')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Monopat&iacute;n</td></tr>
+        <tr><td>Speedboat</td><td class="col-audio"><audio id="aud-speedboat" src="speedboat.mp3"></audio><button class="play-btn" onclick="playAudio('aud-speedboat')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Lancha r&aacute;pida</td></tr>
+        <tr><td>Submarine</td><td class="col-audio"><audio id="aud-submarine" src="submarine.mp3"></audio><button class="play-btn" onclick="playAudio('aud-submarine')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Submarino</td></tr>
+        <tr><td>Taxi / Cab</td><td class="col-audio"><audio id="aud-taxi" src="taxi.mp3"></audio><button class="play-btn" onclick="playAudio('aud-taxi')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Taxi</td></tr>
+        <tr><td>Tanker</td><td class="col-audio"><audio id="aud-tanker" src="tanker.mp3"></audio><button class="play-btn" onclick="playAudio('aud-tanker')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Buque cisterna</td></tr>
+        <tr><td>Tractor</td><td class="col-audio"><audio id="aud-tractor" src="tractor.mp3"></audio><button class="play-btn" onclick="playAudio('aud-tractor')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Tractor</td></tr>
+        <tr><td>Train</td><td class="col-audio"><audio id="aud-train" src="train.mp3"></audio><button class="play-btn" onclick="playAudio('aud-train')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Tren</td></tr>
+        <tr><td>Tram</td><td class="col-audio"><audio id="aud-tram" src="tram.mp3"></audio><button class="play-btn" onclick="playAudio('aud-tram')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Tranv&iacute;a</td></tr>
+        <tr><td>Van</td><td class="col-audio"><audio id="aud-van" src="van.mp3"></audio><button class="play-btn" onclick="playAudio('aud-van')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Furgoneta</td></tr>
+        <tr><td>Yacht</td><td class="col-audio"><audio id="aud-yacht" src="yacht.mp3"></audio><button class="play-btn" onclick="playAudio('aud-yacht')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td>Yate</td></tr>
+    </tbody>
+</table>
+
+<script>
+    /**
+     * Función robusta para reproducir audio. Se recomienda mantener esta versión.
+     */
+    function playAudio(id) {
+        var audio = document.getElementById(id);
+
+        if (!audio) {
+            console.error("Audio element not found with ID: " + id);
+            return;
+        }
+        
+        // Pausar y reiniciar todos los demás audios
+        document.querySelectorAll('audio').forEach(function(el) {
+            if(el !== audio && !el.paused) {
+                el.pause();
+                el.currentTime = 0;
+            }
+        });
+
+        // Reproducir o pausar el seleccionado
+        if (audio.paused || audio.currentTime === 0) {
+            audio.currentTime = 0; 
+            var playPromise = audio.play();
+            
+            if (playPromise !== undefined) {
+                playPromise.catch(error => {
+                    console.error("Playback failed (check file path and browser restrictions): ", error);
+                });
+            }
+        } else {
+            audio.pause();
+            audio.currentTime = 0;
+        }
+    }
+</script>
+
+</body>
+</html>
